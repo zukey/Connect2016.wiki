@@ -5,18 +5,27 @@ FCS チームZ用のプロジェクトです。
 
 めも
 ======
+現状実装予定ないけど足りない機能あげとく。
+* ログイン
+ユーザ特定できてない。
+
+* 結果表示・検索
+運営側が結果のチェックをする方法が提供できてない
+
 
 WebAPI
 -----
 WebAPIでファイルアップロード
+
 http://gooner.hateblo.jp/entry/2014/04/23/multipart/
+
 http://qiita.com/volpe28v@github/items/fd78d70d73e5e26404eb
+
 http://blog.shibayan.jp/entry/20150319/1426750361
 
 swagger
 -----
 WebAPIでファイルアップロードするときのsuwwager定義いじる方法
+
 http://gooner.hateblo.jp/entry/2016/09/26/060154
-
-
 

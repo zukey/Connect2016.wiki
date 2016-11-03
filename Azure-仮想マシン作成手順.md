@@ -16,6 +16,7 @@ Windows10を選択
 ![](https://work0523.blob.core.windows.net/connect2016/2016-11-02 (4).png)
 
 仮想マシンのサイズを選択
+A2とかF2あたりがいいかも。
 ![](https://work0523.blob.core.windows.net/connect2016/2016-11-02 (5).png)
 ![](https://work0523.blob.core.windows.net/connect2016/2016-11-02 (6).png)
 

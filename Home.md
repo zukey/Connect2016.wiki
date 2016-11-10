@@ -3,6 +3,15 @@ Welcome to the Connect2016 wiki!
 Connect 2016 in Koriyama
 FCS チームZ用のプロジェクトです。
 
+WebApi確認方法
+=====
+swaggerで確認。
+↓AzureにデプロイされてるWebAPIを確認する場合のURL
+http://picturestamprallywebapi.azurewebsites.net/swagger/ui/index
+
+ローカルでデバッグするときは、デバッグ実行で立ち上がったURLに/swaggerを付ける
+
+
 めも
 ======
 現状実装予定ないけど足りない機能あげとく。

@@ -46,3 +46,7 @@ http://gooner.hateblo.jp/entry/2016/09/26/060154
 概念モデル
 -----
 ![](https://work0523.blob.core.windows.net/connect2016/model.png)
+
+構成
+-----
+![](https://work0523.blob.core.windows.net/connect2016/composition.png)

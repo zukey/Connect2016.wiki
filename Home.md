@@ -50,3 +50,34 @@ http://gooner.hateblo.jp/entry/2016/09/26/060154
 構成
 -----
 ![](https://work0523.blob.core.windows.net/connect2016/composition.png)
+
+
+ソリューション構成抜粋
+=========
+
+    PictureStampRally               : ソリューションディレクトリ
+        PictureStampRally           : UWPアプリプロジェクト
+            Models                  : UWPアプリモデルクラス群
+                xxxx.cs
+            PictureStampRallyWebApi : REST Client群
+                xxxx.cs
+            ViewModels              : UWPアプリビューモデルクラス群
+                xxxx.cs
+            Views                   : UWPアプリビューファイル群
+                xxxx.xaml
+            MainPage.xaml           : メインページView
+
+        PictureStampRally.WebApi    : WebAPIプロジェクト
+            Controllers             : コントローラ群
+                xxxx.cs
+            Models                  : モデルクラス群
+                DB                  : EntityFrameworkマップクラス群
+                    xxxx.edmx
+                    xxxx.cs
+                ImageApproximate    : 画像スコア化演算用クラス群
+                    xxxx.cs
+                xxxx.cs
+
+        PictureStampRally.Test      : テストプロジェクト
+            UnitTest.cs             : テストクラス
+

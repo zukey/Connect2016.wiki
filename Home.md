@@ -81,3 +81,9 @@ http://gooner.hateblo.jp/entry/2016/09/26/060154
         PictureStampRally.Test      : テストプロジェクト
             UnitTest.cs             : テストクラス
 
+
+画像メタデータ
+=====
+
+https://msdn.microsoft.com/ja-jp/windows/uwp/audio-video-camera/image-metadata
+
